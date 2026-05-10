@@ -11,7 +11,7 @@ The ePO subset is based on the eProcurement Ontology (ePO), which models public 
 | # Records | 50 (sampled from 143) |
 | # Node Shapes | 50 |
 | # Property Shapes | 139 |
-| Avg. NL Length | -- |
+| Avg. NL Length | 116.5 words |
 | Avg. Shapes per Record | 3.78 |
 | Raw Records | 378 |
 | Filtered Records | 235 |

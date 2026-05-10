@@ -8,11 +8,11 @@ The CHEMROF subset is based on the Chemical Entities Mixtures and Reactions Onto
 
 | Property | Value |
 |----------|-------|
-| # Records | 111 |
-| # Node Shapes | 111 |
-| # Property Shapes | 1080 |
-| Avg. NL Length | 197.9 words |
-| Avg. Shapes per Record | 10.73 |
+| # Records | 74 |
+| # Node Shapes | 74 |
+| # Property Shapes | 441 |
+| Avg. NL Length | 154.5 words |
+| Avg. Shapes per Record | 6.96 |
 | Raw Records | 128 |
 | Filtered Records | 17 |
 
@@ -26,8 +26,6 @@ The shapes specify constraints on chemical entities and their relationships. Con
 - Mandatory identifiers
 - Enumerated values via `sh:in`
 - Hierarchical classifications via `sh:datatype`
-
-This subset has the highest average number of shapes per record (10.73), reflecting the complexity of chemical entity modeling.
 
 ---
 

@@ -25,7 +25,6 @@ Constraint patterns in this subset include:
 - Existence and cardinality constraints
 - Datatype constraints
 - Logical and conditional rules
-- A broader range of constraint types than other subsets
 
 Unlike other subsets, the natural language descriptions in this subset are derived from and reviewed based on existing `sh:description` annotations present in the original shapes.
 

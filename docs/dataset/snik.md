@@ -11,7 +11,7 @@ The SNIK subset models information management in healthcare systems using a meta
 | # Records | 27 |
 | # Node Shapes | 30 |
 | # Property Shapes | 49 |
-| Avg. NL Length | -- |
+| Avg. NL Length | 52.0 words |
 | Avg. Shapes per Record | 2.93 |
 | Raw Records | 27 |
 | Filtered Records | 0 |

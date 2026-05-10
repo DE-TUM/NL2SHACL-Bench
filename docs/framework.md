@@ -2,8 +2,7 @@
 
 The NL2SHACL-Framework is an extensible pipeline that supports end-to-end benchmarking of NL2SHACL systems. It covers dataset construction and evaluation while remaining agnostic to the underlying translation model.
 
-<!-- Placeholder: insert framework overview figure here -->
-<!-- docs/images/framework.png -->
+![Framework Overview](images/framework.png)
 
 ---
 
